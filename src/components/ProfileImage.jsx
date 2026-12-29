@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Code2 } from 'lucide-react';
 
-const PROFILE_SRC = '/images/profile.jpg';
+const PROFILE_SRC = import.meta.env.BASE_URL + 'images/profile.jpg';
 
 export default function ProfileImage({ size = 'lg' }) {
   const [failed, setFailed] = useState(false);

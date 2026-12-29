@@ -20,6 +20,8 @@ const placeholderThumb = (title, subtitle) => {
   return `data:image/svg+xml,${svg}`;
 };
 
+const base = import.meta.env.BASE_URL;
+
 export const projects = [
   {
     title: 'AI-Powered Event Management & Team Coordination System',
@@ -28,7 +30,7 @@ export const projects = [
     technologies: ['Go (Golang)', 'HTML5', 'CSS3', 'JavaScript', 'PostgreSQL', 'REST API', 'QR Code Integration'],
     github: 'https://github.com/Divaranan/ai-workshop-hub',
     demo: '#projects',
-    image: '/images/project-event.jpg',
+    image: base + 'images/project-event.jpg',
   },
   {
     title: 'VoiceDuo',
@@ -37,7 +39,7 @@ export const projects = [
     technologies: ['React.js', 'Vite', 'Node.js', 'Express.js', 'Socket.IO', 'Groq AI', 'OpenAI-compatible API', 'Web Speech API', 'Speech Synthesis', 'MySQL', 'Cloudflare Tunnel'],
     github: 'https://github.com/VenySync/VoiceDue',
     demo: '#projects',
-    image: '/images/project-voiceduo.jpg',
+    image: base + 'images/project-voiceduo.jpg',
   },
   {
     title: 'AI Answer Sheet Evaluator',
@@ -46,7 +48,7 @@ export const projects = [
     technologies: ['Next.js', 'React.js', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Express.js', 'Python', 'FastAPI', 'PyTorch', 'Hugging Face', 'PaddleOCR', 'TrOCR', 'OpenCV', 'LaBSE', 'XLM-RoBERTa', 'PostgreSQL', 'Prisma ORM', 'Redis', 'Celery', 'Docker'],
     github: 'https://github.com/VenySync/ai-answer-sheet-evaluator',
     demo: '#projects',
-    image: '/images/project-ai-evaluator.jpg',
+    image: base + 'images/project-ai-evaluator.jpg',
   },
   {
     title: 'Hostel Pass System — Geo Fencing with AI',
@@ -55,7 +57,7 @@ export const projects = [
     technologies: ['React 19', 'Vite', 'React Router', 'Axios', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'bcryptjs', 'Leaflet.js', 'OpenStreetMap', 'Nominatim'],
     github: 'https://github.com/VenySync/hostel-pass-system',
     demo: '#projects',
-    image: '/images/project-hostel.jpg',
+    image: base + 'images/project-hostel.jpg',
   },
   {
     title: 'MediCore HMS',
@@ -64,7 +66,7 @@ export const projects = [
     technologies: ['React.js', 'Vite', 'Tailwind CSS', 'shadcn/ui', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'bcrypt', 'Zod', 'Recharts'],
     github: 'https://github.com/VenySync/MediCore-HMS',
     demo: '#projects',
-    image: '/images/project-medicore.jpg',
+    image: base + 'images/project-medicore.jpg',
   },
   {
     title: 'Signora',
@@ -73,7 +75,7 @@ export const projects = [
     technologies: ['Next.js', 'React', 'JavaScript', 'Go (Golang)', 'PostgreSQL', 'JWT', 'REST API', 'pdf-lib', 'SMTP', 'Node.js'],
     github: 'https://github.com/VenySync/Signora',
     demo: '#projects',
-    image: '/images/project-signora.jpg',
+    image: base + 'images/project-signora.jpg',
   },
   {
     title: 'Voxey',
@@ -82,6 +84,6 @@ export const projects = [
     technologies: ['Tauri 2', 'Svelte', 'TypeScript', 'Vite', 'Rust', 'Tokio', 'WASAPI', 'Whisper AI', 'whisper.cpp', 'Rubato', 'Silero VAD', 'sherpa-onnx', 'ONNX Runtime'],
     github: 'https://github.com/yashharie/VOXY-AI-Powered-Multilingual-Meeting-Transcription-System',
     demo: '#projects',
-    image: '/images/project-voxey.jpg',
+    image: base + 'images/project-voxey.jpg',
   },
 ];

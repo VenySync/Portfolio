@@ -44,13 +44,13 @@ export const certifications = [
     issuer: 'AI Singapore & AVPN',
     date: 'November 13, 2026',
     credentialUrl: '#certifications',
-    image: '/images/cert-ai-fundamentals.jpg',
+    image: import.meta.env.BASE_URL + 'images/cert-ai-fundamentals.jpg',
   },
   {
     title: 'Certificate of Appreciation — AI Horizon 2026',
     issuer: 'Provincial Ministry of Education, Eastern Province',
     date: '2026',
     credentialUrl: 'https://merit.epc.lk',
-    image: '/images/cert-ai-horizon.jpg',
+    image: import.meta.env.BASE_URL + 'images/cert-ai-horizon.jpg',
   },
 ];
