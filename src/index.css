@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #000000;
+  color: #F5F0E8;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: rgba(212, 175, 55, 0.35);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar       { width: 8px; }
+::-webkit-scrollbar-track { background: #000; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#D4AF37, #A0872A);
+  border-radius: 8px;
+}
+
+@layer components {
+
+  /* ── Glass card ─────────────────────────────────────── */
+  .glass-card {
+    @apply relative rounded-2xl border border-brand-gold/20 bg-white/[0.03] backdrop-blur-md;
+    box-shadow: 0 0 24px rgba(212,175,55,0.06), inset 0 1px 0 rgba(212,175,55,0.08);
+  }
+
+  /* ── Glow border (animated gold gradient rim) ────────── */
+  .glow-border { position: relative; }
+  .glow-border::before {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg,
+      rgba(212,175,55,0.70),
+      rgba(245,208,96,0.20),
+      rgba(160,135,42,0.50));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box,
+                  linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    transition: background 0.3s;
+  }
+  .glow-border:hover::before {
+    background: linear-gradient(135deg,
+      rgba(245,208,96,1),
+      rgba(212,175,55,0.60),
+      rgba(160,135,42,0.80));
+  }
+
+  /* ── Gradient text (gold shimmer) ────────────────────── */
+  .gradient-text {
+    background: linear-gradient(90deg,
+      #D4AF37 0%, #F5D060 35%, #FFFACD 55%, #F5D060 70%, #D4AF37 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 4s linear infinite;
+  }
+
+  /* ── Buttons ─────────────────────────────────────────── */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3 text-sm font-semibold text-black transition-all duration-300;
+    background: linear-gradient(135deg, #D4AF37, #F5D060);
+    box-shadow: 0 6px 24px rgba(212,175,55,0.35);
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 36px rgba(212,175,55,0.55);
+    background: linear-gradient(135deg, #F5D060, #D4AF37);
+  }
+  .btn-primary:active { transform: translateY(0); }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border px-7 py-3 text-sm font-semibold transition-all duration-300;
+    border-color: rgba(212,175,55,0.55);
+    color: #D4AF37;
+    background: rgba(212,175,55,0.05);
+  }
+  .btn-outline:hover {
+    background: rgba(212,175,55,0.14);
+    border-color: rgba(245,208,96,0.90);
+    color: #F5D060;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(212,175,55,0.22);
+  }
+
+  /* ── Section typography ──────────────────────────────── */
+  .section-title {
+    @apply text-3xl font-bold sm:text-4xl;
+  }
+  .section-label {
+    @apply mb-2 inline-block rounded-full border border-brand-gold/40 bg-brand-gold/10 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-brand-gold;
+  }
+
+  /* ── Gold divider line ───────────────────────────────── */
+  .gold-divider {
+    @apply mx-auto mt-4 h-px w-16;
+    background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
