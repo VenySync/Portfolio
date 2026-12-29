@@ -69,7 +69,6 @@ export default function About() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, margin: '-60px' }}
                     transition={{ duration: 0.5, delay: 0.1 + i * 0.1 }}
-                    whileHover={{ y: -4 }}
                     className="glass-card glow-border group flex items-center gap-4 p-5 transition-shadow duration-300 hover:shadow-glow"
                   >
                     <span
