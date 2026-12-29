@@ -13,18 +13,6 @@ export const education = [
 
 export const experience = [
   {
-    role: 'Founder & Software Developer',
-    company: 'Tesseract | Software Development Company',
-    period: 'October 2026 – Present',
-    responsibilities: [
-      'Developing web and software applications for clients.',
-      'Building AI-powered solutions and automation systems.',
-      'Designing responsive user interfaces.',
-      'Working with frontend, backend, and databases.',
-      'Managing software projects from concept to implementation.',
-    ],
-  },
-  {
     role: 'AI Engineer',
     company: "Eastern Province IT Volunteer Programme — Chief Secretary's Office, Trincomalee",
     period: 'October 2026 – April 2027',

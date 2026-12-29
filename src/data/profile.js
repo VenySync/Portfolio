@@ -2,7 +2,7 @@
 export const profile = {
   name: 'Elaveny Sivanesan',
   initials: 'ES',
-  roles: ['Founder & Software Developer', 'MERN Stack Developer', 'Full Stack Web Developer', 'AI Enthusiast'],
+  roles: ['AI Engineer', 'MERN Stack Developer', 'Full Stack Web Developer', 'AI Enthusiast'],
   greeting: "Hello, I'm 👋",
   intro:
     'I am an aspiring Full Stack Developer passionate about building modern web applications and exploring innovative AI-powered technologies. I enjoy learning new technologies, solving problems and transforming ideas into practical digital solutions.',

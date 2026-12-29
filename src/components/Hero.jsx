@@ -188,7 +188,7 @@ export default function Hero() {
               className="rounded-full border px-4 py-1 text-sm font-semibold text-brand-gold"
               style={{ borderColor: 'rgba(212,175,55,0.40)', background: 'rgba(212,175,55,0.08)' }}
             >
-              Founder
+              AI Engineer
             </span>
             <span className="text-sm font-semibold text-brand-white/40">|</span>
             <span className="text-lg font-semibold">
